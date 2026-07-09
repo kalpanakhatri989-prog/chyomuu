@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Chyomu ❤️</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    font-family:Arial,sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+}
+
+.card{
+    background:white;
+    width:90%;
+    max-width:500px;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+h1{
+    color:#ff3366;
+}
+
+button{
+    margin-top:20px;
+    padding:15px 30px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    background:#ff3366;
+    color:white;
+    cursor:pointer;
+}
+
+#message{
+    margin-top:20px;
+    display:none;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.heart{
+    position:absolute;
+    color:white;
+    animation:float 6s linear infinite;
+    font-size:25px;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+100%{
+transform:translateY(-100px);
+opacity:1;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Hey Chyomu... ❤️</h1>
+
+<p>This is for you.</p>
+
+<button onclick="showMessage()">Click Here 💌</button>
+
+<div id="message">
+
+<p>Just so you know...</p>
+
+<p><b>You're entirely responsible for the random smile on my face right now. 😊</b></p>
+
+<p>No matter how busy things get, you're always my favorite thought. Sending you a huge hug. 🤍</p>
+
+<p>Just in case no one has told you today...</p>
+
+<p>
+❤️ You're incredible.<br>
+❤️ You're appreciated.<br>
+❤️ And you've got me completely wrapped around your finger.
+</p>
+
+<h2>Dekhyo Chyomu momma??? 😭</h2>
+
+<p>Timi online nahuda timro lagi banako ho. 💕</p>
+
+<h2>I hope this made you smile. ❤️</h2>
+
+</div>
+
+</div>
+
+<script>
+
+function showMessage(){
+document.getElementById("message").style.display="block";
+}
+
+setInterval(function(){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(20+Math.random()*30)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},6000);
+
+},400);
+
+</script>
+
+</body>
+</html>
